@@ -20,10 +20,10 @@ export default function PhotoScreen() {
         cvData.personalInfo.profileImage
     );
 
-    // Solicitar permisos y tomar foto con la cámara
+ 
     const takePhoto = async () => {
         try {
-        // Solicitar permisos de cámara
+
         const cameraPermission =
             await ImagePicker.requestCameraPermissionsAsync();
 
@@ -35,7 +35,7 @@ export default function PhotoScreen() {
             return;
         }
 
-        // Abrir la cámara
+  
         const result = await ImagePicker.launchCameraAsync({
             allowsEditing: true,
             aspect: [1, 1], // Aspecto cuadrado
@@ -51,10 +51,10 @@ export default function PhotoScreen() {
         }
     };
 
-    // Seleccionar foto de la galería
+
     const pickImage = async () => {
         try {
-        // Solicitar permisos de galería
+   
         const galleryPermission =
             await ImagePicker.requestMediaLibraryPermissionsAsync();
 
